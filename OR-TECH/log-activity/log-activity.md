@@ -5,8 +5,8 @@ Log activity
 | No | Date   | Member  | Task                             | Source / search / AI prompt used| Output / GitHub link                      |
 |----|--------|---------|----------------------------------|---------------------------------|-------------------------------------------|
 | 1  |14/12/26|Wafiy|Create log activity|Github|[Log Activity](https://github.com/IrfanWafiy507/S04-G11/edit/main/OR-TECH/log-activity/log-activity.md)|
-| 2  |14/12/26|Yong<br>Aishah<br>Wafiy|Discuss our task|None|Determine role and spesific task of each other                               |
-| 3  |15/12/26|Yong|Create Cover page| Google Search: Canva|[cover page]()|
+| 2  |14/12/26|Yong<br>Aishah<br>Wafiy|Discuss our task|None|Determine role and spesific task of each other|
+| 3  |15/12/26|Yong|Create Cover page| Google Search: Canva|[cover page](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/images/INDUSTRY%20TALK.png)|
 | 4  |15/12/26|Aishah|Personal reflection|Source:industry talk|[reflection.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/reports/reflection.md)|
 |5|15/12/26|Wafiy|Write the speaker's experience|Mr. Muhammad Haziq working at ORTECH as manager|content in Report|
 |6|16/12/26|Yong|references|Google Search:ORTECH (2026). Transforming Data into AI-Ready Intelligence|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
