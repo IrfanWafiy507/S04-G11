@@ -11,5 +11,5 @@ helped me realize how important it is to connect my coursework with real life pr
 -----
 
 #### 3. Wafiy
-
+This industry talk taught me a lot about how to plan a project properly step by step.Instead of immediately looking for a solution to a complex problem,I learned that we can break it down into smaller and manageable parts.Over the next three years,I aim to  strengthen my foundation skills as data engineer such as programming skill and database management to solve the problem effectively and improve my work efficiency.Besides,i will also improve my communication and teamwork abilities because the effective communication able to assist me to understand what client’s need while building my confidence in working with others
 
