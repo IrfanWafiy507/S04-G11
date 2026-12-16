@@ -9,5 +9,5 @@ Log activity
 | 3  |15/12/26|Yong|Create Cover page| Google Search: Canva|[cover page]()|
 | 4  |15/12/26|Aishah|Personal reflection|Source:industry talk|[reflection.md]()|
 |5|16/12/26|Wafiy|Write the speaker's experience|Mr. Muhammad Haziq working at ORTECH as manager|content in Report|
-|6|16/12/26|Yong|refences|Google Search:ORTECH (2026). Transforming Data into AI-Ready Intelligence|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
+|6|16/12/26|Yong|references|Google Search:ORTECH (2026). Transforming Data into AI-Ready Intelligence|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
 |7|16/12/26|Yong|Personal reflection|Source:industry talk|[reflection.md]()|
