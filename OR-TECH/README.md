@@ -1,1 +1,2 @@
-
+## About ORTech
+ORTech is a Malaysian data and analytics company that helps organizations turn their data challenges into working solutions such as data workflows,platforms and dashboards.It takes projects from the first client conversation through proposal,development,testing,handover and one of its main solutions uses the Alteryx tool. ORTech also delivered an industry sharing session and the fictional Retail360 case study for UTM Computer Science students(Data Engineering).
