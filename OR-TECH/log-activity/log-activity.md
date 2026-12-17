@@ -16,5 +16,6 @@ Log activity
 |10|16/12/26|Yong|Write about Steps to handle a data engineering project|Google Search|content in report|
 |11|16/12/26|Wafiy|Write about what project management is|Google Search|content in report|
 |12|17/12/26|Aishah|references|Google Search|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
-
+|13|17/12/26|Aishah|Post the Assignment 2 in Linkdln|Linkdln| [link Linkdln](https://lnkd.in/p/gvn8Xfmp)|
+|14|17/12/26|Wafiy|Update the log activity and post report in github|github|[link github]()
 
