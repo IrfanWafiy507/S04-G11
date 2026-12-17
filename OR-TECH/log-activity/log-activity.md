@@ -14,7 +14,7 @@ Log activity
 |8|16/12/26|Aishah|Write about What ORTECH is|ChatGpt<br>Google Search|content in report|
 |9|16/12/26|Wafiy|Personal reflection|Source:industry talk|[reflection.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/reports/reflection.md)|
 |10|16/12/26|Yong|Write about Steps to handle a data engineering project|Google Search|content in report|
-|10|16/12/26|Wafiy|Write about what project management is|Google Search|content in report|
-|10|17/12/26|Aishah|references|Google Search|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
+|11|16/12/26|Wafiy|Write about what project management is|Google Search|content in report|
+|12|17/12/26|Aishah|references|Google Search|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
 
 
