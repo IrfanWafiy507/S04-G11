@@ -17,5 +17,6 @@ Log activity
 |11|16/12/26|Wafiy|Write about what project management is|Google Search|content in report|
 |12|17/12/26|Aishah|references|Google Search|[references.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/references/references.md)|
 |13|17/12/26|Aishah|Post the Assignment 2 in Linkdln|Linkdln| [link Linkdln](https://lnkd.in/p/gvn8Xfmp)|
-|14|17/12/26|Wafiy|Update the log activity and post report in github|github|[link github]()
+|14|17/12/26|Wafiy|Update the log activity and post report in github|github|[link github](https://github.com/IrfanWafiy507/S04-G11/blob/main/OR-TECH/reports/ORTECH%20REPORT.pdf)|
+|15|18/12/26|Yong|Post report Assignment 2:Industry Talk 2:Ortech in E-Learning|Google Search:E-Learning|report|
 
