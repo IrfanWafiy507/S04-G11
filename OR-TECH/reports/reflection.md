@@ -7,6 +7,8 @@ helped me realize how important it is to connect my coursework with real life pr
 
 ---
 #### 2. Yong
+After attending ORTECH's industry sharing, I gained a better understanding of the real-world data engineering industry and the skills required to succeed in this field. The sharing helped me realise that data engineering involves not only the technical knowledge but also the communication, teamwork and problem-solving skills. Over the next three years, I will focus on improving my programming skills, gaining practical experience through projects and developing my soft skills. ORTECH has inspired me to think beyond coding and understand how technology can solve real business problems. I hope I can become a capable data engineering professional by applying these lessons in the future.
+
 
 -----
 
