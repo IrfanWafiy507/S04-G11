@@ -6,5 +6,5 @@ Log activity
 |----|------|-------|--------|------|----------------------------------|----------------------|
 |1|21/12|Initialize|Wafiy|Create log activity in Github|search:Github|[log activity](https://github.com/IrfanWafiy507/S04-G11/edit/main/design-thinking/readme.md)|
 |2|21/12|Meeting|Yong<br>Aishah<br>Wafiy|Discusss design thinking plan|Google Meet|Determine role and spesific task of each other|
-| 3  |21/12|propose problem|Yong<br>Aishah<br>Wafiy|set the appointment with stakeholder|                                  |                      |
-| 4  |      |       |        |      |                                  |                      |
+|3|21/12|Appoinment|Wafiy|set the appointment with stakeholder|Gmail|successfully contact with our first stackholder: Dr Fadhil|
+|4|22/12|propose problem|Yong<br>Aishah<br>Wafiy|Meeting with stakeholder: Dr. Mohd Fadhil Md Din(Environmental Sustainability & Water Security Reseacher|face-to-face at M50|Identified potential problems related to the current sustainability practices<br>[images]()                      |
