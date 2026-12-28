@@ -10,4 +10,10 @@ Log activity
 |4|22/12|propose problem|Yong<br>Aishah<br>Wafiy|Meeting with stakeholder: Dr. Mohd Fadhil Md Din(Environmental Sustainability & Water Security Reseacher|face-to-face at M50|Identified potential problems related to the current sustainability practices.<br>[images](https://github.com/IrfanWafiy507/S04-G11/blob/main/design-thinking/Images/stakeholders/ipasa.jpeg)|
 |5|22/12|appointment|Aishah|set the appointment and meeting with stakeholder|Instagram chat|successfully contact with our second stackholder: JKP KTDI|
 |6|23/12|propose problem|Yong<br>Aishah<br>Wafiy|Meeting with stakeholder: JKP KTDI(Biro Kelestarian)|Google Meet|Gathered valuable insight to improve and refine our proposed project idea.<br>[Images](https://github.com/IrfanWafiy507/S04-G11/blob/main/design-thinking/Images/stakeholders/jkp-ktdi.png)|
+|7|27/12|appointment|Wafiy|set the appointment and meeting with stakeholder|whatapps|successfully contact with our third stackholder: JKP KTHO|
+|8|28/12|appointment|Yong<br>Aishah<br>Wafiy|Meeting with stakeholder: JKP KTHO(Biro Kelestarian)|Google meet|obtained suggestions and recommendations from stakeholder<br>[Images]()|
+|9|28/12|
+|10|28/12|
+|11|28/12|prototype|Aishah|Develop the prototype based on stakeholder requirement|Figma<br>Canva|design system successfully developed|
+
 
