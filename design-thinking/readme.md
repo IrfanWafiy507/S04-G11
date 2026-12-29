@@ -15,5 +15,6 @@ Log activity
 |9|28/12|Ideate|Yong<br>Aishah<br>Wafiy|Brainstorming and evaluate idea to determine the effective solution and considering all possibilities.|Chatgpt|list all ideas and choose the best one|
 |10|28/12|Writing|Yong|Provide and fill google doc to write the content of report|Search:google doc|Prepare the [report]()|
 |11|28/12|prototype|Aishah|Develop the prototype based on stakeholder requirement|Figma<br>Canva|design system successfully developed|
+|12|28/12|reflection
 
 
