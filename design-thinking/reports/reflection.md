@@ -1,5 +1,5 @@
 # Reflections
-### This section contain individual personal reflections written by each group member based on their learning experiences and understanding throughout the industry talk.
+### This section contain individual personal reflections written by each group member based on their learning experiences and understanding throughout the Design Thinking Project.
 
 #### YONG JIAR XIN:
 My goal is to become a competent Data Engineer who can transform raw data into meaningful information and develop solutions to real-world problems.
