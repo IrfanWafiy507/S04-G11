@@ -15,9 +15,9 @@ Log activity
 |9|28/12|Ideate|Yong<br>Aishah<br>Wafiy|Brainstorming and evaluate idea to determine the effective solution and considering all possibilities.|Chatgpt|list all ideas and choose the best one|
 |10|28/12|Writing|Yong|Provide and fill google doc to write the content of report|Search:google doc|Prepare the [report]()|
 |11|28/12|prototype|Aishah|Develop the prototype based on stakeholder requirement|Figma<br>Canva|design system successfully developed|
-|12|28/12/26|reflection|Aishah|Write Personal reflection and answer the question|Source:Dr shahizan website|[reflection.md]()|
-|13|28/12/26|reflection|Yong|Write Personal reflection and answer the question|Source:Dr shahizan website|[reflection.md]()|
-|14|28/12/26|reflection|Wafiy|Write Personal reflection and answer the question|Source:Dr shahizan website|[reflection.md]()|
+|12|28/12/26|reflection|Aishah|Write Personal reflection and answer the question|Source:Dr shahizan website|[reflection.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/design-thinking/reports/reflection.md)|
+|13|28/12/26|reflection|Yong|Write Personal reflection and answer the question|Source:Dr shahizan website|[reflection.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/design-thinking/reports/reflection.md)|
+|14|28/12/26|reflection|Wafiy|Write Personal reflection and answer the question|Source:Dr shahizan website|[reflection.md](https://github.com/IrfanWafiy507/S04-G11/blob/main/design-thinking/reports/reflection.md)|
 |15|29/12/26|Meeting|Yong<br>Aishah<br>Wafiy|discuss about our project  need to be expand to several Universities(Big data) and generalise the system so everyone able to use the system or idea that we presented.|meeting face to face.|Adjustment to the idea and solution.|
 
 
